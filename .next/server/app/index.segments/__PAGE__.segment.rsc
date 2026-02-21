@@ -1,0 +1,6 @@
+1:"$Sreact.fragment"
+2:I[34849,["/_next/static/chunks/28b28d0a6a1f102f.js"],"default"]
+3:I[97367,["/_next/static/chunks/2f236954d6a65e12.js"],"OutletBoundary"]
+4:"$Sreact.suspense"
+0:{"buildId":"ma9GLxxaX0OYPmeP_H78w","rsc":["$","$1","c",{"children":[["$","div",null,{"className":"page","children":[["$","header",null,{"className":"hero","children":[["$","div",null,{"children":[["$","p",null,{"className":"eyebrow","children":"Three.js · STL Viewer"}],["$","h1",null,{"children":"Upload an STL and inspect it instantly."}],["$","p",null,{"className":"lead","children":"Lightweight, client-side rendering with orbit controls and clean lighting."}]]}],["$","div",null,{"className":"badge","children":"Local Rendering"}]]}],["$","main",null,{"className":"layout","children":["$","$L2",null,{}]}],["$","footer",null,{"className":"footer","children":[["$","span",null,{"children":"Drag to rotate. Scroll to zoom. Shift + drag to pan."}],["$","span",null,{"children":"No uploads leave your browser."}]]}]]}],[["$","script","script-0",{"src":"/_next/static/chunks/28b28d0a6a1f102f.js","async":true}]],["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"loading":null,"isPartial":false}
+5:null

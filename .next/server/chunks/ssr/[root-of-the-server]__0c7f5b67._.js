@@ -1,0 +1,3 @@
+module.exports=[95563,a=>{a.v({className:"space_grotesk_2e4740d0-module__N0DJgq__className"})},33290,a=>{"use strict";var b=a.i(7997),c=a.i(95563);let d={className:c.default.className,style:{fontFamily:"'Space Grotesk', 'Space Grotesk Fallback'",fontStyle:"normal"}};function e({children:a}){return(0,b.jsx)("html",{lang:"en",children:(0,b.jsx)("body",{className:d.className,children:a})})}null!=c.default.variable&&(d.variable=c.default.variable),a.s(["default",()=>e,"metadata",0,{title:"STL Upload Viewer",description:"Upload and view STL files with Three.js in Next.js."}],33290)}];
+
+//# sourceMappingURL=%5Broot-of-the-server%5D__0c7f5b67._.js.map
