@@ -16,6 +16,8 @@
 
 * {
   box-sizing: border-box;
+  -webkit-user-select: none;
+  user-select: none;
 }
 
 html, body {
@@ -35,9 +37,10 @@ body {
   grid-template-rows: auto 1fr auto;
   gap: 24px;
   min-height: 100vh;
-  padding: 28px clamp(18px, 4vw, 48px);
+  padding: 64px clamp(18px, 4vw, 48px) 28px;
   animation: .9s ease-out forwards fadeIn;
   display: grid;
+  position: relative;
 }
 
 .hero {
@@ -71,11 +74,38 @@ body {
   text-transform: uppercase;
   letter-spacing: .12em;
   color: var(--accent);
-  background: #7df0c914;
-  border: 1px solid #7df0c959;
   border-radius: 999px;
   padding: 10px 16px;
   font-size: 12px;
+}
+
+.signature {
+  color: var(--accent);
+  letter-spacing: .18em;
+  text-transform: uppercase;
+  background: #7df0c914;
+  border: 1px solid #7df0c959;
+  border-radius: 999px;
+  align-items: center;
+  padding: 10px 14px;
+  font-size: 11px;
+  text-decoration: none;
+  transition: border-color .2s, background .2s, transform .2s;
+  display: inline-flex;
+  position: absolute;
+  top: 30px;
+  right: 30px;
+}
+
+.signature:hover {
+  background: #7df0c929;
+  border-color: #66b7ff99;
+  transform: translateY(-1px);
+}
+
+.signature:focus-visible {
+  outline: 2px solid var(--accent-2);
+  outline-offset: 2px;
 }
 
 .layout {

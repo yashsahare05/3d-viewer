@@ -3,6 +3,14 @@ import StlViewer from "../components/StlViewer";
 export default function Page() {
   return (
     <div className="page">
+      <a
+        className="signature"
+        href="https://github.com/yashsahare05"
+        target="_blank"
+        rel="noreferrer"
+      >
+        GitHub @yashsahare05
+      </a>
       <header className="hero">
         <div>
           <p className="eyebrow">Three.js · STL Viewer</p>
