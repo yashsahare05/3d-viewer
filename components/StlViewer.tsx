@@ -35,7 +35,7 @@ export default function StlViewer() {
   const [isReady, setIsReady] = useState(false);
   const [isLoading, setIsLoading] = useState(false);
   const [loadProgress, setLoadProgress] = useState(0);
-  const [upAxis, setUpAxis] = useState<UpAxis>("y");
+  const [upAxis, setUpAxis] = useState<UpAxis>("z");
 
   useEffect(() => {
     const container = containerRef.current;
@@ -56,19 +56,19 @@ export default function StlViewer() {
     controls.maxDistance = 400;
     controls.zoomSpeed = 1.2;
 
-    const ambient = new THREE.HemisphereLight(0xffffff, 0x1e2a44, 0.9);
-    const keyLight = new THREE.DirectionalLight(0xffffff, 1.0);
+    const ambient = new THREE.HemisphereLight(0xffffff, 0xffffff, 1.0);
+    const keyLight = new THREE.DirectionalLight(0xffffff, 1.2);
     keyLight.position.set(4, 8, 6);
-    const fillLight = new THREE.DirectionalLight(0x66b7ff, 0.4);
+    const fillLight = new THREE.DirectionalLight(0x7c3aed, 0.2);
     fillLight.position.set(-5, -2, -3);
     scene.add(ambient, keyLight, fillLight);
 
     const gridMaterial = new THREE.LineBasicMaterial({
-      color: 0xd7deee,
-      opacity: 0.75,
+      color: 0x7c3aed,
+      opacity: 0.15,
       transparent: true,
     });
-    const grid = new THREE.GridHelper(200, 40, 0x9aa8c7, 0xd7deee);
+    const grid = new THREE.GridHelper(200, 40, 0x7c3aed, 0xeeeeee);
     grid.material = gridMaterial;
     grid.position.y = 0;
     scene.add(grid);
@@ -81,21 +81,21 @@ export default function StlViewer() {
         new THREE.Vector3(-axisLength, 0, 0),
         new THREE.Vector3(axisLength, 0, 0),
       ]),
-      new THREE.LineBasicMaterial({ color: 0xff6b6b })
+      new THREE.LineBasicMaterial({ color: 0xef4444 }) // Red-500
     );
     const yAxis = new THREE.Line(
       new THREE.BufferGeometry().setFromPoints([
         new THREE.Vector3(0, -axisLength, 0),
         new THREE.Vector3(0, axisLength, 0),
       ]),
-      new THREE.LineBasicMaterial({ color: 0x7df0c9 })
+      new THREE.LineBasicMaterial({ color: 0x22c55e }) // Green-500
     );
     const zAxis = new THREE.Line(
       new THREE.BufferGeometry().setFromPoints([
         new THREE.Vector3(0, 0, -axisLength),
         new THREE.Vector3(0, 0, axisLength),
       ]),
-      new THREE.LineBasicMaterial({ color: 0x66b7ff })
+      new THREE.LineBasicMaterial({ color: 0x3b82f6 }) // Blue-500
     );
     scene.add(xAxis, yAxis, zAxis);
     axisLinesRef.current = [xAxis, yAxis, zAxis];
@@ -130,9 +130,9 @@ export default function StlViewer() {
       return sprite;
     };
 
-    const labelX = createLabelSprite("X", "#ff6b6b");
-    const labelY = createLabelSprite("Y", "#7df0c9");
-    const labelZ = createLabelSprite("Z", "#66b7ff");
+    const labelX = createLabelSprite("X", "#ef4444");
+    const labelY = createLabelSprite("Y", "#22c55e");
+    const labelZ = createLabelSprite("Z", "#3b82f6");
     const labelOffset = 0.95;
     if (labelX) {
       labelX.position.set(labelOffset, 0, 0);
@@ -349,9 +349,9 @@ export default function StlViewer() {
     geometry.computeBoundingBox();
 
     const material = new THREE.MeshStandardMaterial({
-      color: 0x7df0c9,
-      metalness: 0.15,
-      roughness: 0.45,
+      color: 0x7c3aed, // Purple
+      metalness: 0.1,
+      roughness: 0.5,
     });
 
     const mesh = new THREE.Mesh(geometry, material);

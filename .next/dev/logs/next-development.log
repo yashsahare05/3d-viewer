@@ -1,37 +1,6 @@
-[00:00:03.273] Server  WARN    ⚠ Duplicate page detected. app\page.js and app\page.tsx resolve to /
-[00:00:03.274] Server  WARN    ⚠ Duplicate page detected. app\page.js and app\page.tsx resolve to /
-[00:00:03.276] Server  LOG     ✓ Ready in 2.4s
-[00:00:30.533] Server  LOG     ✓ Compiled in 82ms
-[00:01:32.911] Server  LOG     ✓ Compiled in 49ms
-[00:01:33.986] Browser ERROR   ./app/globals.css:17:1
-Parsing CSS source code failed
-  15 |   box-sizing: border-box;
-  16 |   user
-> 17 | }
-     | ^
-  18 |
-  19 | html,
-  20 | body {
-
-Unexpected end of input
-
-Import trace:
-  Client Component Browser:
-    ./app/globals.css [Client Component Browser]
-    ./app/layout.tsx [Server Component]
-[00:02:27.100] Server  LOG     ✓ Compiled in 9ms
-[00:03:45.357] Server  LOG     ✓ Compiled in 10ms
-[00:03:50.643] Server  LOG     ✓ Compiled in 11ms
-[00:03:53.505] Server  LOG     ✓ Compiled in 9ms
-[00:04:01.810] Server  LOG     ✓ Compiled in 10ms
-[00:04:04.258] Server  LOG     ✓ Compiled in 9ms
-[00:04:15.386] Server  LOG     ✓ Compiled in 12ms
-[00:04:18.827] Server  LOG     ✓ Compiled in 9ms
-[00:04:22.491] Server  LOG     ✓ Compiled in 70ms
-[00:04:23.887] Server  LOG     ✓ Compiled in 9ms
-[00:04:58.317] Server  LOG     ✓ Compiled in 10ms
-[00:05:55.839] Server  LOG     ✓ Compiled in 11ms
-[00:06:05.287] Server  LOG     ✓ Compiled in 9ms
-[00:07:15.295] Server  LOG     ✓ Compiled in 9ms
-[00:07:39.275] Server  LOG     ✓ Compiled in 10ms
-[00:08:00.208] Server  LOG     ✓ Compiled in 9ms
+[00:00:02.874] Server  WARN    ⚠ Duplicate page detected. app\page.js and app\page.tsx resolve to /
+[00:00:02.874] Server  WARN    ⚠ Duplicate page detected. app\page.js and app\page.tsx resolve to /
+[00:00:02.875] Server  LOG     ✓ Ready in 1782ms
+[00:00:26.717] Server  LOG     ✓ Compiled in 128ms
+[00:02:14.968] Server  LOG     ✓ Compiled in 15ms
+[00:03:53.910] Server  LOG     ✓ Compiled in 18ms

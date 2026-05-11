@@ -9,8 +9,8 @@ const spaceGrotesk = Space_Grotesk({
 });
 
 export const metadata: Metadata = {
-  title: "STL Upload Viewer",
-  description: "Upload and view STL files with Three.js in Next.js.",
+  title: "Vertex | STL Viewer",
+  description: "Minimal STL file viewer built with Three.js and Next.js.",
 };
 
 export default function RootLayout({ children }: { children: ReactNode }) {

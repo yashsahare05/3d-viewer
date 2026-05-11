@@ -3,24 +3,25 @@ import StlViewer from "../components/StlViewer";
 export default function Page() {
   return (
     <div className="page">
-      <a
-        className="signature"
-        href="https://github.com/yashsahare05"
-        target="_blank"
-        rel="noreferrer"
-      >
-        GitHub @yashsahare05
-      </a>
       <header className="hero">
         <div>
-          <p className="eyebrow">Three.js · STL Viewer</p>
-          <h1>Upload an STL and inspect it instantly.</h1>
+          <p className="eyebrow">Vertex · Core</p>
+          <h1>Vertex STL Viewer</h1>
           <p className="lead">
-            Lightweight, client-side rendering with orbit controls and clean
-            lighting.
+            Minimal, client-side STL inspection with professional lighting and controls.
           </p>
         </div>
-        <div className="badge">Local Rendering</div>
+        <div style={{ display: 'flex', alignItems: 'center', gap: '16px' }}>
+          <div className="badge">Local Rendering</div>
+          <a
+            className="signature"
+            href="https://github.com/yashsahare05"
+            target="_blank"
+            rel="noreferrer"
+          >
+            GitHub @yashsahare05
+          </a>
+        </div>
       </header>
 
       <main className="layout">

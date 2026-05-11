@@ -3,15 +3,15 @@
   --lightningcss-light: initial;
   --lightningcss-dark: ;
   color-scheme: light;
-  --bg: #0b111f;
-  --bg-soft: #141d34;
-  --panel: #0f1626db;
-  --panel-border: #7896c847;
-  --accent: #7df0c9;
-  --accent-2: #66b7ff;
-  --text: #e6ecf7;
-  --muted: #a9b3c7;
-  --shadow: 0 24px 60px #060c1880;
+  --bg: #fff;
+  --bg-soft: #fcfaff;
+  --panel: #fff;
+  --panel-border: #efeeff;
+  --accent: #7c3aed;
+  --accent-2: #8b5cf6;
+  --text: #111827;
+  --muted: #6b7280;
+  --shadow: 0 4px 30px #7c3aed14;
 }
 
 * {
@@ -21,7 +21,7 @@
 }
 
 html, body {
-  background: radial-gradient(1000px 600px at 20% 0%, #1c3257 0%, transparent 55%), radial-gradient(900px 600px at 80% 20%, #1a2945 0%, transparent 55%), linear-gradient(160deg, var(--bg), var(--bg-soft));
+  background: var(--bg);
   min-height: 100%;
   color: var(--text);
   margin: 0;
@@ -37,16 +37,16 @@ body {
   grid-template-rows: auto 1fr auto;
   gap: 24px;
   min-height: 100vh;
-  padding: 64px clamp(18px, 4vw, 48px) 28px;
+  padding: 32px clamp(18px, 4vw, 48px);
   animation: .9s ease-out forwards fadeIn;
   display: grid;
   position: relative;
 }
 
 .hero {
-  justify-content: space-between;
-  align-items: center;
-  gap: 24px;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 16px;
   display: flex;
 }
 
@@ -73,33 +73,30 @@ body {
 .badge {
   text-transform: uppercase;
   letter-spacing: .12em;
-  color: var(--accent);
-  border-radius: 999px;
-  padding: 10px 16px;
+  color: var(--muted);
+  padding: 8px 0;
   font-size: 12px;
+  font-weight: 500;
 }
 
 .signature {
   color: var(--accent);
-  letter-spacing: .18em;
+  letter-spacing: .1em;
   text-transform: uppercase;
-  background: #7df0c914;
-  border: 1px solid #7df0c959;
+  background: #7c3aed0d;
+  border: 1px solid #7c3aed33;
   border-radius: 999px;
   align-items: center;
-  padding: 10px 14px;
+  padding: 8px 14px;
   font-size: 11px;
   text-decoration: none;
   transition: border-color .2s, background .2s, transform .2s;
   display: inline-flex;
-  position: absolute;
-  top: 30px;
-  right: 30px;
 }
 
 .signature:hover {
-  background: #7df0c929;
-  border-color: #66b7ff99;
+  border-color: var(--accent);
+  background: #7c3aed1a;
   transform: translateY(-1px);
 }
 
@@ -136,23 +133,23 @@ body {
 
 .dropzone {
   text-align: center;
-  background: #0d1526a6;
-  border: 1.5px dashed #7df0c999;
+  background: #fdfcff;
+  border: 1.5px dashed #7c3aed4d;
   border-radius: 16px;
   padding: 18px;
   transition: border-color .2s, transform .2s, background .2s;
 }
 
 .dropzone.hover {
-  border-color: var(--accent-2);
-  background: #141f36d9;
+  border-color: var(--accent);
+  background: #f9f7ff;
   transform: translateY(-2px);
 }
 
 .dropzone label {
-  color: var(--text);
+  background: var(--accent);
+  color: #fff;
   cursor: pointer;
-  background: linear-gradient(120deg, #7df0c933, #66b7ff40);
   border-radius: 999px;
   align-items: center;
   gap: 10px;
@@ -182,8 +179,8 @@ body {
 }
 
 .upload-progress__track {
-  background: #7df0c91f;
-  border: 1px solid #66b7ff40;
+  background: #f3f0ff;
+  border: 1px solid #e5e0ff;
   border-radius: 999px;
   height: 8px;
   overflow: hidden;
@@ -191,10 +188,10 @@ body {
 
 .upload-progress__fill {
   border-radius: inherit;
-  background: linear-gradient(90deg, var(--accent), var(--accent-2));
+  background: var(--accent);
   height: 100%;
+  box-shadow: none;
   transition: width .2s;
-  box-shadow: 0 0 12px #66b7ff73;
 }
 
 .meta {
@@ -231,8 +228,8 @@ body {
 
 .axis-option {
   cursor: pointer;
-  background: #0f162699;
-  border: 1px solid #7df0c959;
+  background: #fcfcfc;
+  border: 1px solid #eee;
   border-radius: 999px;
   align-items: center;
   gap: 8px;
@@ -243,8 +240,8 @@ body {
 }
 
 .axis-option:hover {
-  background: #0f1626cc;
-  border-color: #66b7ff99;
+  border-color: var(--accent);
+  background: #f8f6ff;
   transform: translateY(-1px);
 }
 
@@ -253,10 +250,10 @@ body {
 }
 
 .viewer {
+  border: 1px solid var(--panel-border);
   min-height: 420px;
   box-shadow: var(--shadow);
-  background: radial-gradient(circle at 30% 25%, #7df0c92e, #0000 55%), radial-gradient(circle at 70% 70%, #66b7ff33, #0000 55%), #0b1222;
-  border: 1px solid #768ebe40;
+  background: #fff;
   border-radius: 22px;
   position: relative;
   overflow: hidden;
@@ -295,7 +292,7 @@ body {
 .overlay {
   text-align: center;
   color: var(--muted);
-  background: linear-gradient(120deg, #0d1526b3, #0000);
+  background: #fffc;
   place-items: center;
   padding: 24px;
   display: grid;
