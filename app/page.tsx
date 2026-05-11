@@ -1,4 +1,4 @@
-import StlViewer from "../components/StlViewer";
+import ModelViewer from "../components/ModelViewer";
 
 export default function Page() {
   return (
@@ -6,9 +6,9 @@ export default function Page() {
       <header className="hero">
         <div>
           <p className="eyebrow">Vertex · Core</p>
-          <h1>Vertex STL Viewer</h1>
+          <h1>Vertex 3D Viewer</h1>
           <p className="lead">
-            Minimal, client-side STL inspection with professional lighting and controls.
+            Professional multi-format 3D inspection in your browser.
           </p>
         </div>
         <div style={{ display: 'flex', alignItems: 'center', gap: '16px' }}>
@@ -25,7 +25,7 @@ export default function Page() {
       </header>
 
       <main className="layout">
-        <StlViewer />
+        <ModelViewer />
       </main>
 
       <footer className="footer">

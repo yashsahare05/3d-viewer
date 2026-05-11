@@ -4,3 +4,9 @@
 [00:00:26.717] Server  LOG     ✓ Compiled in 128ms
 [00:02:14.968] Server  LOG     ✓ Compiled in 15ms
 [00:03:53.910] Server  LOG     ✓ Compiled in 18ms
+[00:27:03.247] Server  LOG     ✓ Compiled in 74ms
+[00:27:08.179] Server  ERROR   ⨯ ReferenceError: StlViewer is not defined
+[00:27:08.643] Browser ERROR   uncaughtError: ReferenceError: StlViewer is not defined
+[00:27:56.062] Server  LOG     ✓ Compiled in 70ms
+[00:29:02.742] Server  LOG     ✓ Compiled in 35ms
+[00:29:11.430] Server  LOG     ✓ Compiled in 19ms
